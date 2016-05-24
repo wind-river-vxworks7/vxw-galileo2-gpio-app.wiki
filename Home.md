@@ -12,8 +12,6 @@ In order to run this example you need an Intel Galileo Gen2 board connected to t
 
 From the Helix App Cloud select __Create new project__. When the dialog box appears, enter a __Project name__, and select the _GalileoGPIO_ example from the drop-down of __Project templates__.
 
-![](./images/projcreate.jpg)
-
 
 ## Description
 
@@ -88,7 +86,7 @@ Finally, GPIO 7 is the signal that actually connects to IO13 and the LED on the 
 
 Before you panic look carefully for the surface mount LED next to the USB host connector (the big USB connector).  The LED is buried in there. 
 
-![](./images/intel-galileo-gen2-Led.png)
+![](https://github.com/wind-river-vxworks7/vxw-galileo2-gpio-app/blob/master/images/intel-galileo-gen2-Led.png)
 
 ## Further Reading
 
