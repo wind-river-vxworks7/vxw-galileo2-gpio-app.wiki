@@ -4,7 +4,7 @@ This example program demonstrates the use of general purpose I/O (GPIO) on an In
 
 ## Required Hardware
 
-* An Intel Galileo Gen 2 board connected to Helix App Cloud
+* an Intel Galileo Gen 2 board connected to Helix App Cloud
 
 ## Create the Project
 
