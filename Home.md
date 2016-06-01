@@ -32,12 +32,12 @@ These functions return a 0 if they succeed, or non-zero if they fail.
 
 The program starts in **main( )** function of **main.c **. The example allocates the GPIO pins needed, sets them according to the table above, and executes a loop that turns the LED connected to IO13 on and off.
 
+Procedure:
 ### Step 1: Allocate the Required Pins
 
 As per the table, you need three GPIO pins to blink the LED: 30, 46, and 7. The first block of code in **main.c** allocates these pins. The **gpio_alloc( )** call (implemented in **gpioutils.c**) does this work for you.
 
-``` 
-
+``` cpp
  if (gpio_alloc(30))    /* Create /sys/class/gpio/gpio30 (Internal MUX) */
         err_exit();
         
