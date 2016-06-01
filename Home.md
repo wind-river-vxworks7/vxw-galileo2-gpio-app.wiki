@@ -23,16 +23,16 @@ Most of the pins on the Galileo Gen 2 Arduino interface have multiple functions;
 
 To reduce the amount of typing required, the example provides a few functions to perform repetitive operations. The functions are implemented in **gpioutils.c**:
 
-* 'int gpio_alloc(int gpionum)` - Allocates (exports) the requested GPIO.
-* `int gpio_dealloc(int gpionum)` - Deallocates (unexports) the requested GPIO.
-* `int gpio_set_direction(int gpionum, char *direction)` - Sets the request GPIO pin to either "in" or "out".
-* `int gpio_write_pin(int gpionum, char *value)` - Sets the requested GPIO output pin to logic "1" or "0".
+* **int gpio_alloc(int gpionum)** - Allocates (exports) the requested GPIO.
+* **int gpio_dealloc(int gpionum)** - Deallocates (unexports) the requested GPIO.
+* **int gpio_set_direction(int gpionum, char *direction)** - Sets the request GPIO pin to either "in" or "out".
+* **int gpio_write_pin(int gpionum, char *value)** - Sets the requested GPIO output pin to logic "1" or "0".
  
 These functions return a 0 if they succeed, or non-zero if they fail.
 
 The program starts in **main( )** function of **main.c **. The example allocates the GPIO pins needed, sets them according to the table above, and executes a loop that turns the LED connected to IO13 on and off.
 
-Procedure:
+## Procedure
 ### Step 1: Allocate the Required Pins
 
 As per the table, you need three GPIO pins to blink the LED: 30, 46, and 7. The first block of code in **main.c** allocates these pins. The **gpio_alloc( )** call (implemented in **gpioutils.c**) does this work for you.
